@@ -1,0 +1,9 @@
+attribute,group,employees,actual_attrition,flag_rate
+Gender,Female,139,0.144,0.216
+Gender,Male,229,0.17,0.192
+AgeGroup,<=30,94,0.255,0.33
+AgeGroup,31-45,208,0.12,0.173
+AgeGroup,46+,66,0.152,0.106
+MaritalStatus,Divorced,84,0.071,0.119
+MaritalStatus,Married,169,0.142,0.13
+MaritalStatus,Single,115,0.252,0.365

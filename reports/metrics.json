@@ -1,0 +1,24 @@
+{
+  "best_model": "logistic_regression",
+  "cv_auc": {
+    "logistic_regression": 0.837,
+    "random_forest": 0.808
+  },
+  "test_auc": 0.803,
+  "test_avg_precision": 0.596,
+  "base_attrition_rate": 0.16,
+  "top20_attrition_rate": 0.486,
+  "top20_share_of_leavers_found": 0.61,
+  "top_drivers": [
+    "OverTime",
+    "YearsSinceLastPromotion",
+    "StockOptionLevel",
+    "JobSatisfaction",
+    "NumCompaniesWorked",
+    "EnvironmentSatisfaction",
+    "BusinessTravel",
+    "JobInvolvement",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear"
+  ]
+}
